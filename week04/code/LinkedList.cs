@@ -223,7 +223,6 @@ public class LinkedList : IEnumerable<int>
             yield return curr.Data; // Provide each item to the user.
             curr = curr.Prev; // Go backward in the linked list.
         }
-        yield return 0; // replace this line with the correct yield return statement(s)
     }
 
     public override string ToString()
